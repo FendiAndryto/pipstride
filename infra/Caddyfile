@@ -13,7 +13,7 @@
 }
 
 # 1. Apex Domain: Public marketing site (purely static, zero auth/cookies)
-{$MARKETING_DOMAIN:pipstride.homever.my.id} {
+{$MARKETING_DOMAIN:pipstridelab.com} {
     encode gzip zstd
 
     header {
@@ -28,7 +28,7 @@
 }
 
 # 2. Product Subdomain: Authenticated web console & API
-{$PIPSTRIDE_DOMAIN:app-pipstride.homever.my.id} {
+{$PIPSTRIDE_DOMAIN:app.pipstridelab.com} {
     encode gzip zstd
 
     @outsideReplayTerminal not path /replay/terminal.html
@@ -51,7 +51,7 @@
 # an IP allowlist until TOTP is enrolled on every privileged account (§5); after
 # that the allowlist remains as defence in depth. Compose with Cloudflare Access
 # on this hostname for identity-aware gating at the edge.
-{$ADMIN_DOMAIN:admin-pipstride.homever.my.id} {
+{$ADMIN_DOMAIN:admin.pipstridelab.com} {
     encode gzip zstd
 
     header {

@@ -6,7 +6,7 @@ const repoRoot = fileURLToPath(new URL('../..', import.meta.url));
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://pipstride.homever.my.id',
+  site: 'https://pipstridelab.com',
   output: 'static',
   build: {
     format: 'directory'

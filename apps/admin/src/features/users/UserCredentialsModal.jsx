@@ -4,7 +4,7 @@ import { Button } from '../../components/ui/Button';
 import { Check, Copy, KeyRound } from 'lucide-react';
 
 const DASHBOARD_URL =
-  import.meta.env.VITE_APP_URL || 'https://app-pipstride.homever.my.id';
+  import.meta.env.VITE_APP_URL || 'https://app.pipstridelab.com';
 
 export function UserCredentialsModal({ isOpen, onClose, credentials }) {
   const [copied, setCopied] = useState(false);

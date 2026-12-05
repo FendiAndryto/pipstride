@@ -1,11 +1,11 @@
 //+------------------------------------------------------------------+
 //|                                           PipstrideMonitor.mq5   |
 //|                                  Copyright 2026, Pipstride       |
-//|                                  https://pipstride.com           |
+//|                                  https://pipstridelab.com        |
 //+------------------------------------------------------------------+
 #property service
 #property copyright "Pipstride"
-#property link      "https://pipstride.com"
+#property link      "https://pipstridelab.com"
 #property version   "2.00"
 #property description "Pipstride Pure Read-Only MT5 Telemetry Background Service (Zero Trade Execution - Tamper Proof)"
 
@@ -13,7 +13,7 @@
 // A Service is configured from the Navigator, not from a chart, so every
 // technical value is baked in at compile time. The dashboard only ever asks
 // the user for the bridge token.
-const string InpBackendUrl        = "https://app-pipstride.homever.my.id";      // Backend API URL
+const string InpBackendUrl        = "https://app.pipstridelab.com";         // Backend API URL
 const int    InpHeartbeatInterval = 5;                                          // Heartbeat interval in seconds
 const int    InpHistoryDays       = 90;                                         // History lookback days (0 = all)
 const bool   InpVerboseLog        = false;                                      // Print detailed logs
@@ -137,7 +137,7 @@ string SanitizeBackendUrl(string raw)
    // Fall back to default production server if left empty
    if(StringLen(clean) == 0)
    {
-      clean = "https://app-pipstride.homever.my.id";
+      clean = "https://app.pipstridelab.com";
    }
 
    // Auto-upgrade remote HTTP to HTTPS to prevent 301 redirect method degradation to GET

@@ -12,9 +12,9 @@ services:
       - "80:80"
       - "443:443"
     environment:
-      - PIPSTRIDE_DOMAIN=${PIPSTRIDE_DOMAIN:-app-pipstride.homever.my.id}
-      - MARKETING_DOMAIN=${MARKETING_DOMAIN:-pipstride.homever.my.id}
-      - ADMIN_DOMAIN=${ADMIN_DOMAIN:-admin-pipstride.homever.my.id}
+      - PIPSTRIDE_DOMAIN=${PIPSTRIDE_DOMAIN:-app.pipstridelab.com}
+      - MARKETING_DOMAIN=${MARKETING_DOMAIN:-pipstridelab.com}
+      - ADMIN_DOMAIN=${ADMIN_DOMAIN:-admin.pipstridelab.com}
       - ADMIN_ALLOWED_IPS=${ADMIN_ALLOWED_IPS:-127.0.0.1/32}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro

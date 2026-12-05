@@ -18,7 +18,7 @@ const {
   ogType = 'website',
 } = Astro.props;
 
-const canonicalURL = canonical || new URL(Astro.url.pathname, Astro.site || 'https://pipstride.homever.my.id').href;
+const canonicalURL = canonical || new URL(Astro.url.pathname, Astro.site || 'https://pipstridelab.com').href;
 const currentPath = Astro.url.pathname;
 ---
 
@@ -45,14 +45,14 @@ const currentPath = Astro.url.pathname;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:locale" content="en_US" />
-    <meta property="og:image" content={new URL('/favicon.svg', Astro.site || 'https://pipstride.homever.my.id').href} />
+    <meta property="og:image" content={new URL('/favicon.svg', Astro.site || 'https://pipstridelab.com').href} />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content={canonicalURL} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={new URL('/favicon.svg', Astro.site || 'https://pipstride.homever.my.id').href} />
+    <meta name="twitter:image" content={new URL('/favicon.svg', Astro.site || 'https://pipstridelab.com').href} />
 
     <!-- Google Fonts: Outfit & JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
